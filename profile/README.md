@@ -2,7 +2,7 @@
 
 The software arm of [VEFK](https://www.vefkmedia.com).
 
-We build the automations that run VEFK's studio, label and podcasts, and we open-source what can help others, especially non-profits and small teams without an engineering budget.
+We build the automations that run VEFK's Media, label and podcasts, and we open-source what can help others, especially non-profits and small teams without an engineering budget.
 
 ## What lives here
 
