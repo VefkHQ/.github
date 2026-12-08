@@ -12,6 +12,6 @@ We build the automations that run VEFK's Media, label and podcasts, and we open-
 
 ## Working with us
 
-Running a non-profit or a community project and need a hand with software? Write to us at social@vefkmedia.com.
+Running a non-profit or a community project and need a hand with software? Write to us at collaboration@vefkmedia.com.
 
 Part of the VEFK family: [Media](https://www.vefkmedia.com) · [Studio](https://www.vefkmedia.com/studio)
