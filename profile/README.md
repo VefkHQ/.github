@@ -1,27 +1,63 @@
-# VEFK
+# VEFK HQ
 
-The software arm of [VEFK](https://www.vefkmedia.com).
+**The software arm of [VEFK](https://www.vefkmedia.com).** We build the tools that run VEFK's media, label and podcast work, and we open-source the ones that can help other people: small, documented, and safe to run on your own machine.
 
-We build the automations that run VEFK's Media, label and podcasts, and we open-source what can help others, especially non-profits and small teams without an engineering budget.
+## vefkit
 
-## What lives here
+**[vefkit](https://github.com/VefkHQ/vefkit)** is our first open-source project: one CLI for the chores around AI-assisted work.
 
-- **Automations.** Publishing, rendering and archiving pipelines used across VEFK.
-- **Open-source tools.** Small, documented utilities anyone can use.
-- **Pro bono.** Code we build with non-profits and community projects.
+Its first command, `vefkit archive`, copies your AI session exports, agent outputs and project notes into a git repo, and **scans them for secrets before a single file is copied**. Session logs are exactly where API keys get pasted; vefkit is the copy-and-commit step with a seatbelt.
 
-## Working with us
+- Zero runtime dependencies, Node 20+, MIT
+- Sources are read-only: nothing in your folders is modified or deleted
+- A finding blocks the whole run and tells you the file, the line and the kind of secret, with the value redacted
+- Next: `vefkit scan`, then `vefkit lint` for `CLAUDE.md`, `AGENTS.md`, skills and `.mcp.json`
 
-Running a non-profit or a community project and need a hand with software? Write to us at collaboration@vefkmedia.com.
+```bash
+git clone https://github.com/VefkHQ/vefkit.git && cd vefkit
+npm install && npm run build
+node dist/cli.js archive --help
+```
+
+[Read the README](https://github.com/VefkHQ/vefkit#readme) · [Public roadmap](https://github.com/orgs/VefkHQ/projects/2) · [Changelog](https://github.com/VefkHQ/vefkit/blob/main/CHANGELOG.md)
+
+## Contribute
+
+vefkit is built in the open, and first-time contributors are welcome.
+
+1. Pick a [`good first issue`](https://github.com/VefkHQ/vefkit/labels/good%20first%20issue). Each one is sized for an evening and names the files to touch and the test to copy. Want something bigger? See [`help wanted`](https://github.com/VefkHQ/vefkit/labels/help%20wanted).
+2. Comment on the issue and mention the maintainer. It gets assigned to you, so two people never do the same work.
+3. Open a pull request. Setup is three commands (`npm install`, `npm test`, `npm run build`), and the [contributor guide](https://github.com/VefkHQ/vefkit/blob/main/CONTRIBUTING.md) covers the rest.
+
+Every merged contributor is credited in the README and the release notes. Found a security problem? Please use [private reporting](https://github.com/VefkHQ/vefkit/security/policy), not a public issue.
+
+## How we work
+
+- **Small on purpose.** No runtime dependencies unless there is no other way; every dependency is something you would have to audit.
+- **Safe by default.** Read-only sources, secrets blocked before they are written, GitHub Actions pinned to commit SHAs, secret scanning with push protection, and CodeQL on vefkit.
+- **In the open.** The [roadmap board](https://github.com/orgs/VefkHQ/projects/2) is the real plan, with priorities, sizes and dates.
+
+## Also here
+
+- **[visual-prompter](https://github.com/VefkHQ/visual-prompter)**: prompt templates and a generator for image and video models.
+- **Pro bono.** We build software with non-profits and community projects that have no engineering budget. Running one and need a hand? Write to collaboration@vefkmedia.com.
 
 ## Recent activity
 
-- **Dec 19** · [vefkit #63](https://github.com/VefkHQ/vefkit/pull/63) merged: detect Twilio API key SIDs. Thanks @sapeya-dev, first contribution!
-- **Dec 19** · [vefkit #46](https://github.com/VefkHQ/vefkit/pull/46) merged: `vefkit-allow-next-line` marker for the secret scan. Thanks @Divyanshgupta2580!
+<!-- recent-activity:start -->
+- **Dec 19** · Day one in public: 11 pull requests from 6 outside contributors merged into [vefkit](https://github.com/VefkHQ/vefkit). Thank you @mydd7, @sapeya-dev, @Divyanshgupta2580, @2k5shubham, @Moaz-Khur and @OussamaBouali88.
+- **Dec 19** · Security hardening: [#96](https://github.com/VefkHQ/vefkit/pull/96) pins every GitHub Action to a commit SHA and [#94](https://github.com/VefkHQ/vefkit/pull/94) adds private reporting and supported versions to SECURITY.md. Thanks @Moaz-Khur, first contributions!
+- **Dec 19** · [vefkit #90](https://github.com/VefkHQ/vefkit/pull/90) merged: archived files are written as `0644`, never executable. Thanks @OussamaBouali88, first contribution!
+- **Dec 19** · [vefkit #76](https://github.com/VefkHQ/vefkit/pull/76) merged: UTF-16 and BOM-prefixed files are decoded before the secret scan. Thanks @mydd7!
+- **Dec 19** · [vefkit #75](https://github.com/VefkHQ/vefkit/pull/75) and [#63](https://github.com/VefkHQ/vefkit/pull/63) merged: Telegram bot tokens and Twilio API key SIDs are detected. Thanks @sapeya-dev!
+- **Dec 19** · [vefkit #66](https://github.com/VefkHQ/vefkit/pull/66) merged: skipped files are summarised by reason. Thanks @mydd7, first contribution!
+- **Dec 19** · [vefkit #46](https://github.com/VefkHQ/vefkit/pull/46) merged: `vefkit-allow-next-line` marker for the secret scan. Thanks @Divyanshgupta2580, first contribution!
 - **Dec 19** · [vefkit #45](https://github.com/VefkHQ/vefkit/pull/45) merged: link to the public roadmap. Thanks @2k5shubham, first contribution!
-- **Dec 19** · [vefkit #27](https://github.com/VefkHQ/vefkit/pull/27) merged: contributor guide, code of conduct, security policy and templates.
 - **Dec 19** · [vefkit](https://github.com/VefkHQ/vefkit) is public: a zero-dependency CLI that archives AI-session folders into git, with a secret scan before every commit.
+<!-- recent-activity:end -->
 
 Want to help? Pick a `good first issue` on the [roadmap board](https://github.com/orgs/VefkHQ/projects/2).
+
+---
 
 Part of the VEFK family: [Media](https://www.vefkmedia.com) · [Studio](https://www.vefkmedia.com/studio)
