@@ -14,12 +14,13 @@ Its first command, `vefkit archive`, copies your AI session exports, agent outpu
 - Next: `vefkit scan`, then `vefkit lint` for `CLAUDE.md`, `AGENTS.md`, skills and `.mcp.json`
 
 ```bash
-git clone https://github.com/VefkHQ/vefkit.git && cd vefkit
-npm install && npm run build
-node dist/cli.js archive --help
+npm install -g @vefkhq/vefkit
+vefkit init && vefkit archive --dry-run
 ```
 
-[Read the README](https://github.com/VefkHQ/vefkit#readme) · [Public roadmap](https://github.com/orgs/VefkHQ/projects/2) · [Changelog](https://github.com/VefkHQ/vefkit/blob/main/CHANGELOG.md)
+[![npm](https://img.shields.io/npm/v/%40vefkhq%2Fvefkit?label=npm)](https://www.npmjs.com/package/@vefkhq/vefkit) [![CI](https://github.com/VefkHQ/vefkit/actions/workflows/ci.yml/badge.svg)](https://github.com/VefkHQ/vefkit/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/VefkHQ/vefkit/blob/main/LICENSE)
+
+[v0.1.0 release](https://github.com/VefkHQ/vefkit/releases/tag/v0.1.0) · [npm](https://www.npmjs.com/package/@vefkhq/vefkit) · [Read the README](https://github.com/VefkHQ/vefkit#readme) · [Public roadmap](https://github.com/orgs/VefkHQ/projects/2) · [Changelog](https://github.com/VefkHQ/vefkit/blob/main/CHANGELOG.md)
 
 ## Contribute
 
@@ -45,6 +46,7 @@ Every merged contributor is credited in the README and the release notes. Found 
 ## Recent activity
 
 <!-- recent-activity:start -->
+- **Dec 19** · [vefkit v0.1.0](https://github.com/VefkHQ/vefkit/releases/tag/v0.1.0) is out and on npm as [`@vefkhq/vefkit`](https://www.npmjs.com/package/@vefkhq/vefkit): `npm install -g @vefkhq/vefkit`. Six contributors are credited in the release notes.
 - **Dec 19** · Day one in public: 11 pull requests from 6 outside contributors merged into [vefkit](https://github.com/VefkHQ/vefkit). Thank you @mydd7, @sapeya-dev, @Divyanshgupta2580, @2k5shubham, @Moaz-Khur and @OussamaBouali88.
 - **Dec 19** · Security hardening: [#96](https://github.com/VefkHQ/vefkit/pull/96) pins every GitHub Action to a commit SHA and [#94](https://github.com/VefkHQ/vefkit/pull/94) adds private reporting and supported versions to SECURITY.md. Thanks @Moaz-Khur, first contributions!
 - **Dec 19** · [vefkit #90](https://github.com/VefkHQ/vefkit/pull/90) merged: archived files are written as `0644`, never executable. Thanks @OussamaBouali88, first contribution!
@@ -61,3 +63,4 @@ Want to help? Pick a `good first issue` on the [roadmap board](https://github.co
 ---
 
 Part of the VEFK family: [Media](https://www.vefkmedia.com) · [Studio](https://www.vefkmedia.com/studio)
+
