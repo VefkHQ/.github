@@ -2,6 +2,17 @@
 
 **The software arm of [VEFK](https://www.vefkmedia.com).** We build the tools that run VEFK's media, label and podcast work, and we open-source the ones that can help other people: small, documented, and safe to run on your own machine.
 
+## The VEFK family
+
+| | |
+|---|---|
+| **VEFK Studio** | Design, marketing and product work for brands. [vefkmedia.com/studio](https://www.vefkmedia.com/studio) |
+| **VEFK Media** | Narrative podcasts and YouTube, made in Istanbul. [vefkmedia.com](https://www.vefkmedia.com) |
+| **VEFK Records** | Music production and a label. Coming soon. |
+| **VEFK HQ** | Software: automations, open-source tools and pro bono code. You are here. |
+
+Follow along on [LinkedIn](https://www.linkedin.com/company/vefkhq) · packages on [npm](https://www.npmjs.com/org/vefkhq) · mirror on [GitLab](https://gitlab.com/vefkhq)
+
 ## vefkit
 
 **[vefkit](https://github.com/VefkHQ/vefkit)** is our first open-source project: one CLI for the chores around AI-assisted work.
@@ -11,7 +22,8 @@ Its first command, `vefkit archive`, copies your AI session exports, agent outpu
 - Zero runtime dependencies, Node 20+, MIT
 - Sources are read-only: nothing in your folders is modified or deleted
 - A finding blocks the whole run and tells you the file, the line and the kind of secret, with the value redacted
-- Next: `vefkit scan`, then `vefkit lint` for `CLAUDE.md`, `AGENTS.md`, skills and `.mcp.json`
+- New on `main` for v0.2.0: `vefkit scan` checks any folder for secrets, `vefkit doctor` checks your setup, and `.gz` files are scanned inside
+- Next: `vefkit lint` for `CLAUDE.md`, `AGENTS.md`, skills and `.mcp.json`
 
 ```bash
 npm install -g @vefkhq/vefkit
@@ -46,6 +58,9 @@ Every merged contributor is credited in the README and the release notes. Found 
 ## Recent activity
 
 <!-- recent-activity:start -->
+- **Dec 20** · Night shift on [vefkit](https://github.com/VefkHQ/vefkit): `vefkit scan` ([#125](https://github.com/VefkHQ/vefkit/pull/125)), `vefkit doctor` ([#153](https://github.com/VefkHQ/vefkit/pull/153)), a config JSON Schema ([#150](https://github.com/VefkHQ/vefkit/pull/150)) and a demo GIF in the README ([#138](https://github.com/VefkHQ/vefkit/pull/138)).
+- **Dec 20** · Security: protected files can no longer be archived by any config ([#113](https://github.com/VefkHQ/vefkit/pull/113), [#147](https://github.com/VefkHQ/vefkit/pull/147), [#149](https://github.com/VefkHQ/vefkit/pull/149)), gzip files are scanned inside ([#137](https://github.com/VefkHQ/vefkit/pull/137)), and secret rules stay fast on huge lines ([#135](https://github.com/VefkHQ/vefkit/pull/135)). Thanks @OussamaBouali88 and @viftode4!
+- **Dec 20** · Releases will be published from GitHub Actions with npm provenance ([#148](https://github.com/VefkHQ/vefkit/pull/148)).
 - **Dec 19** · [vefkit v0.1.0](https://github.com/VefkHQ/vefkit/releases/tag/v0.1.0) is out and on npm as [`@vefkhq/vefkit`](https://www.npmjs.com/package/@vefkhq/vefkit): `npm install -g @vefkhq/vefkit`. Six contributors are credited in the release notes.
 - **Dec 19** · Day one in public: 11 pull requests from 6 outside contributors merged into [vefkit](https://github.com/VefkHQ/vefkit). Thank you @mydd7, @sapeya-dev, @Divyanshgupta2580, @2k5shubham, @Moaz-Khur and @OussamaBouali88.
 - **Dec 19** · Security hardening: [#96](https://github.com/VefkHQ/vefkit/pull/96) pins every GitHub Action to a commit SHA and [#94](https://github.com/VefkHQ/vefkit/pull/94) adds private reporting and supported versions to SECURITY.md. Thanks @Moaz-Khur, first contributions!
@@ -62,5 +77,5 @@ Want to help? Pick a `good first issue` on the [roadmap board](https://github.co
 
 ---
 
-Part of the VEFK family: [Media](https://www.vefkmedia.com) · [Studio](https://www.vefkmedia.com/studio)
+Part of the VEFK family: [Studio](https://www.vefkmedia.com/studio) · [Media](https://www.vefkmedia.com) · Records (soon) · HQ
 
