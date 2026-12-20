@@ -1,14 +1,13 @@
 # VEFK HQ
 
-**The software arm of [VEFK](https://www.vefkmedia.com).** We build the tools that run VEFK's media, label and podcast work, and we open-source the ones that can help other people: small, documented, and safe to run on your own machine.
+**The software arm of [VEFK](https://www.vefkmedia.com).** We build the tools that run VEFK's studio and media work, and we open-source the ones that can help other people: small, documented, and safe to run on your own machine.
 
 ## The VEFK family
 
 | | |
 |---|---|
 | **VEFK Studio** | Design, marketing and product work for brands. [vefkmedia.com/studio](https://www.vefkmedia.com/studio) |
-| **VEFK Media** | Narrative podcasts and YouTube, made in Istanbul. [vefkmedia.com](https://www.vefkmedia.com) |
-| **VEFK Records** | Music production and a label. Coming soon. |
+| **VEFK Media** | Narrative podcasts and YouTube. [vefkmedia.com](https://www.vefkmedia.com) |
 | **VEFK HQ** | Software: automations, open-source tools and pro bono code. You are here. |
 
 Follow along on [LinkedIn](https://www.linkedin.com/company/vefkhq) · packages on [npm](https://www.npmjs.com/org/vefkhq) · mirror on [GitLab](https://gitlab.com/vefkhq)
@@ -77,5 +76,5 @@ Want to help? Pick a `good first issue` on the [roadmap board](https://github.co
 
 ---
 
-Part of the VEFK family: [Studio](https://www.vefkmedia.com/studio) · [Media](https://www.vefkmedia.com) · Records (soon) · HQ
+Part of the VEFK family: [Studio](https://www.vefkmedia.com/studio) · [Media](https://www.vefkmedia.com) · HQ
 
