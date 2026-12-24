@@ -6,7 +6,6 @@ We build the tools that run VEFK's studio and media work, and we open-source the
 
 <samp>studio&nbsp;&nbsp;&nbsp;<a href="https://www.vefkmedia.com/studio">VEFK Studio</a>, brand identity, websites and marketing</samp><br>
 <samp>media&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://www.vefkmedia.com">VEFK Media</a>, narrative podcasts and YouTube</samp><br>
-<samp>records&nbsp;&nbsp;VEFK Records, music and distribution</samp><br>
 <samp>hq&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Software, open source and pro bono code. You are here.</samp>
 
 <a href="https://www.npmjs.com/org/vefkhq"><img src="https://raw.githubusercontent.com/VefkHQ/.github/main/profile/b-npm.png" alt="npm" height="28"></a>&nbsp;
@@ -37,6 +36,18 @@ Zero runtime dependencies, Node 20+, MIT. Sources are read-only, findings are re
 
 [v0.2.0 release](https://github.com/VefkHQ/vefkit/releases/tag/v0.2.0) · [README](https://github.com/VefkHQ/vefkit#readme) · [Changelog](https://github.com/VefkHQ/vefkit/blob/main/CHANGELOG.md) · [Roadmap](https://github.com/orgs/VefkHQ/projects/2)
 
+## resilkit
+
+**[resilkit](https://github.com/VefkHQ/resilkit)** tells small companies whether the EU Cyber Resilience Act applies to their product, and what they have to do by when. Answer a few questions, in English or Turkish, and leave with:
+
+- a first answer, with the reason and the article of the law
+- a to-do list, sorted by the date each duty applies from
+- drafts you can use: a disclosure policy, a `security.txt` file, reports to the authorities and a message to your users
+
+Everything runs in the browser tab: no account, no cookies, no server, zero dependencies, MIT. Download the repository and open `index.html`. It is a guide, not legal advice.
+
+[README](https://github.com/VefkHQ/resilkit#readme) · [Contribute](https://github.com/VefkHQ/resilkit/blob/main/CONTRIBUTING.md) · [Report a wrong legal text](https://github.com/VefkHQ/resilkit/issues/new?template=legal-text.yml)
+
 ## Also here
 
 - **[visual-prompter](https://github.com/VefkHQ/visual-prompter)**: prompt templates and a generator for Nano Banana, Higgsfield, Grok Imagine and GPT Image 2.5.
@@ -55,6 +66,7 @@ Merged work is credited in the changelog and the release notes. Found a security
 ## Recent activity
 
 <!-- recent-activity:start -->
+- **Dec 24** · [resilkit](https://github.com/VefkHQ/resilkit) is public: a one-page EU Cyber Resilience Act check for small companies, in English and Turkish. Built by @mehmetalikaner and @ozgurdayanir.
 - **Dec 24** · `vefkit scan -` reads standard input ([#214](https://github.com/VefkHQ/vefkit/pull/214), thanks @viftode4), and agent login files are never archived ([#215](https://github.com/VefkHQ/vefkit/pull/215), thanks @ozgurdayanir).
 - **Dec 23** · [vefkit v0.2.0](https://github.com/VefkHQ/vefkit/releases/tag/v0.2.0) is out: `scan`, `lint`, `doctor` and Markdown session pages. Thank you @AmmarJamil23, @mehmetalikaner, @mydd7, @okanerturan, @OussamaBouali88, @ozgurdayanir and @viftode4.
 - **Dec 23** · Codex sessions ([#209](https://github.com/VefkHQ/vefkit/pull/209)), a baseline so old repos fail only on new findings ([#210](https://github.com/VefkHQ/vefkit/pull/210)) and a look inside base64 values ([#211](https://github.com/VefkHQ/vefkit/pull/211)). Thanks @mehmetalikaner!
